@@ -1,5 +1,5 @@
-# Poker Online
-Welcome to the official repository for my online, web-hosted poker game. You can always visit my website free of charge to enjoy a game of online poker with your loved ones. It is beginner friendly.
+# Anusha's Poker Online
+Welcome to the official repository for my online, web-hosted poker game. You can always visit my website free of charge to enjoy a game of online poker with your loved ones. It is beginner friendly. Note that we only have functionality for the Texas Hold'em version of poker.
 
 ## Why work on this project? 
 
