@@ -35,8 +35,8 @@ public class Player {
         }
 
         int allIn = chips;
+        System.out.printf("%s went ALL IN %s %n", name, chips);
         chips = 0;
-        System.out.printf("%s went ALL IN", name);
         return allIn;
     }
 
